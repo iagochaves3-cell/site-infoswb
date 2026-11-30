@@ -5450,14 +5450,14 @@ Apresentações descritas (verificação individual pendente):
 Solução oral 2,5 mg/mL; Comprimidos orodispersíveis 10 mg; Comprimidos 20 mg
 
 Resumo de Indicações Clínicas:
-Anti-histamínico de segunda geração não sedativo, altamente seletivo para receptores H1 periféricos. Indicado no tratamento sintomático da rinite alérgica (intermitente e persistente) e urticária crônica espontânea em crianças ≥ 2 anos.
+Anti-histamínico de segunda geração não sedativo, altamente seletivo para receptores H1 periféricos. Indicado no tratamento sintomático da rinite alérgica (intermitente e persistente) e urticária crônica espontânea em crianças de 6 a 11 anos com peso ≥ 20 kg (solução oral) e a partir de 12 anos (comprimido).
 
 Esquemas Posológicos Pediátricos Detalhados (Indicação • População • Dose, Intervalo e Duração):
-• [Rinite Alérgica / Urticária — 2 a 11 anos (peso < 30 kg) (VO)]: 10 mg (4 mL da solução oral ou 1 comprimido orodispersível de 10 mg) uma vez ao dia — Administrar 1 hora antes ou 2 horas após a ingestão de alimentos ou sucos de frutas.
-• [Crianças ≥ 12 anos e Peso ≥ 30 kg (VO)]: 20 mg (1 comprimido de 20 mg) uma vez ao dia — Tomar em jejum
+• [Rinite Alérgica / Urticária — 6 a 11 anos (peso ≥ 20 kg) (VO)]: 10 mg (4 mL da solução oral ou 1 comprimido orodispersível de 10 mg) uma vez ao dia — Administrar 1 hora antes ou 2 horas após a ingestão de alimentos ou sucos de frutas.
+• [Adolescentes ≥ 12 anos (VO)]: 20 mg (1 comprimido de 20 mg) uma vez ao dia — Tomar em jejum
 
 Contraindicações, Restrições Etárias e Alertas Clínicos:
-Idade: Não aprovado para menores de 2 anos de idade.; Interação Alimentar: Sucos de frutas (especialmente toranja e maçã) reduzem expressivamente a biodisponibilidade por inibição do OATP1A2.
+Idade: Não usar em menores de 6 anos ou com peso inferior a 20 kg (bula Alektos Ped: eficácia e segurança não estabelecidas abaixo de 2 anos e pouca experiência entre 2 e 5 anos).; Interação Alimentar: Sucos de frutas (especialmente toranja e maçã) reduzem expressivamente a biodisponibilidade por inibição do OATP1A2.
 
 Status da fonte: DOCUMENTARY_ONLY_REQUIRES_REGIMEN_LEVEL_SOURCE_MAPPING
 
@@ -5886,13 +5886,13 @@ COMPLEMENTO DOCUMENTAL ANVISA — 25/10/2026
 Identidade nominal exata; fonte documental com mapeamento por regime pendente. Não autoriza cálculo, prescrição, seleção de apresentação ou extrapolação de dose/diluição. Não substitui revisões clínicas específicas.
 
 Apresentações descritas (verificação individual pendente):
-Solução para inalação/nebulização 0,25 mg/mL (0,02 mg/gota); Aerossol inalatório pressurizado (spray) 20 mcg/puff; Spray nasal 0,03%
+Solução para inalação/nebulização 0,25 mg/mL (0,0125 mg/gota; 1 mL = 20 gotas); Aerossol inalatório pressurizado (spray) 20 mcg/puff; Spray nasal 0,03%
 
 Resumo de Indicações Clínicas:
 Anticolinérgico inalatório de curta ação (antagonista muscarínico SAMA). Primeira linha em associação com beta-2 agonistas nas primeiras horas da crise asmática aguda moderada a grave e broncoespasmo refratário na emergência pediátrica.
 
 Esquemas Posológicos Pediátricos Detalhados (Indicação • População • Dose, Intervalo e Duração):
-• [Crise Asmática Aguda na Emergência — Nebulização (Inalatória)]: Crianças < 20 kg: 0,25 mg (1 mL = 20 a 25 gotas). Crianças ≥ 20 kg: 0,5 mg (2 mL = 40 a 50 gotas). — Associado a salbutamol/fenoterol a cada 20 a 30 minutos na primeira hora (até 3 doses) e depois a cada 4 a 6 horas.
+• [Crise Asmática Aguda na Emergência — Nebulização (Inalatória)]: Crianças < 20 kg: 0,25 mg (1 mL = 20 gotas). Crianças ≥ 20 kg: 0,5 mg (2 mL = 40 gotas). — Associado a salbutamol/fenoterol a cada 20 a 30 minutos na primeira hora (até 3 doses) e depois a cada 4 a 6 horas.
 • [Crise Asmática — Spray com Espaçador (Inalatória)]: 4 a 8 jatos (80 a 160 mcg) com espaçador valvulado a cada 20 minutos na primeira hora. — Sempre em associação com SABA
 • [Rinorreia na Rinite Alérgica (Spray Nasal)]: Crianças ≥ 6 anos: 2 jatos em cada narina 2 a 3 vezes ao dia — Uso sintomático
 
