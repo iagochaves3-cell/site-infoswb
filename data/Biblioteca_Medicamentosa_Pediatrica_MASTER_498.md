@@ -39825,10 +39825,9 @@ es/supraventriculare
 s complexas -
 manutenção
 ≥2 anos; rim normal
-Iniciar 30 mg/m²/dose VO a cada 8 h (=90 mg/m²/dia). Aumentar
-com intervalo ≥36 h entre etapas; máximo 60 mg/m²/dose a cada 8
-h (=180 mg/m²/dia, ≈360 mg/dia do adulto). Dose por superfície
-corporal, não por peso. Tratamento contínuo, titulado pelo
+Iniciar 1,2 mg/kg/dose VO a cada 8 h (=3,6 mg/kg/dia). Aumentar
+com intervalo ≥36 h entre etapas; máximo 2,4 mg/kg/dose a cada 8
+h (=7,2 mg/kg/dia). Tratamento contínuo, titulado pelo
 QTc/frequência e resposta. [S1]
 Mesmas indicações
 em menores de 2
@@ -39837,9 +39836,9 @@ Lactentes/neonatos
 RESTRIÇÃO / CONTEXTO
 ESPECÍFICO
 Multiplicar a dose de ≥2 anos pelo fator etário da curva específica da
-bula. Exemplos da bula: 20 meses fator 0,97; 1 mês fator 0,68 (≈20 mg/m²/dose); 1 semana fator 0,3 (9 mg/m²/dose). Não
+bula. Exemplos da bula: 1 mês fator 0,7; 1 semana fator 0,3. Não
 interpolar idade gestacional/pós-natal sem farmacologia clínica. [S1]
-Não aplicar 30 mg/m² a cada 8 h integral ao neonato; estado de equilíbrio pode levar ≥1 semana; fonte não
+Não aplicar 1,2 mg/kg a cada 8 h integral ao neonato; fonte não
 fornece equação contínua para todas idades.
 MONITORIZAÇÃO E PRECAUÇÕES Iniciar/reiniciar em hospital com ECG e eletrólitos corrigidos; QT
 ≥500 ms exige redução/aumento do intervalo/suspensão. Eliminação renal: intervalo e dose devem
