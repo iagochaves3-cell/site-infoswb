@@ -9,40 +9,40 @@
 <style id="pp-escuro">
 /* ===== tema escuro deste site — acento #a3e635 ===== */
 :root,html,body{
-  --pp-ac:#a3e635; --pp-bg:#0c120a; --pp-bg2:#1a2018; --pp-bg3:#242922;
-  --pp-fg:#f2f1ee; --pp-mut:#727570; --pp-line:#2e332c; --pp-line2:#41463f;
+  --pp-ac:#a3e635; --pp-bg:var(--ivac-bg,#0c120a); --pp-bg2:#1a2018; --pp-bg3:#242922;
+  --pp-fg:var(--ivac-texto,#f2f1ee); --pp-mut:#727570; --pp-line:var(--ivac-linha,#2e332c); --pp-line2:#41463f;
   /* herda a intenção do site: sobrescreve o que ele declara */
-  --bg:#0c120a !important; --background:#0c120a !important; --paper:#0c120a !important;
-  --base:#0c120a !important; --fundo:#0c120a !important; --body-bg:#0c120a !important;
-  --panel:#1a2018 !important; --surface:#1a2018 !important; --card:#1a2018 !important;
-  --bg2:#1a2018 !important; --bg-2:#1a2018 !important; --surface-2:#242922 !important;
-  --fg:#f2f1ee !important; --text:#f2f1ee !important; --ink:#f2f1ee !important;
-  --foreground:#f2f1ee !important; --cor-texto:#f2f1ee !important;
-  --muted:#727570 !important; --dim:#727570 !important; --sub:#727570 !important;
-  --hint:#727570 !important; --muted-foreground:#727570 !important;
-  --line:#2e332c !important; --border:#2e332c !important; --rule:#2e332c !important;
+  --bg:#0c120a !important; --background:var(--ivac-bg,#0c120a) !important; --paper:var(--ivac-superficie,#0c120a) !important;
+  --base:var(--ivac-bg,#0c120a) !important; --fundo:#0c120a !important; --body-bg:var(--ivac-bg,#0c120a) !important;
+  --panel:var(--ivac-superficie,#1a2018) !important; --surface:var(--ivac-superficie,#1a2018) !important; --card:var(--ivac-superficie,#1a2018) !important;
+  --bg2:#1a2018 !important; --bg-2:var(--ivac-bg,#1a2018) !important; --surface-2:var(--ivac-superficie,#242922) !important;
+  --fg:var(--ivac-texto,#f2f1ee) !important; --text:var(--ivac-texto,#f2f1ee) !important; --ink:var(--ivac-texto,#f2f1ee) !important;
+  --foreground:var(--ivac-texto,#f2f1ee) !important; --cor-texto:#f2f1ee !important;
+  --muted:var(--ivac-texto-suave,#727570) !important; --dim:#727570 !important; --sub:#727570 !important;
+  --hint:#727570 !important; --muted-foreground:var(--ivac-texto,#727570) !important;
+  --line:var(--ivac-linha,#2e332c) !important; --border:var(--ivac-linha,#2e332c) !important; --rule:var(--ivac-linha,#2e332c) !important;
   --borda:#2e332c !important; --divider:#2e332c !important;
-  --accent:#a3e635 !important; --primary:#a3e635 !important; --cor:#a3e635 !important;
-  --brand:#a3e635 !important; --destaque:#a3e635 !important;
+  --accent:var(--ivac-destaque,#a3e635) !important; --primary:var(--ivac-destaque,#a3e635) !important; --cor:#a3e635 !important;
+  --brand:var(--ivac-destaque,#a3e635) !important; --destaque:#a3e635 !important;
   color-scheme:dark !important;
 }
 /* camada de segurança: só o que ficou claro sem variável */
-html,body{background:#0c120a !important;color:#f2f1ee !important}
+html,body{background:var(--ivac-bg,#0c120a) !important;color:var(--ivac-texto,#f2f1ee) !important}
 body>header,body>nav,body>aside,nav.site,header.site{
-  background:#1a2018 !important;border-color:#2e332c !important;color:#f2f1ee !important}
-body>main,body>footer{background:#0c120a !important;color:#f2f1ee !important}
-table th{background:#242922 !important;color:#f2f1ee !important;border-color:#2e332c !important}
-table td{border-color:#2e332c !important}
+  background:var(--ivac-superficie,#1a2018) !important;border-color:var(--ivac-linha,#2e332c) !important;color:var(--ivac-texto,#f2f1ee) !important}
+body>main,body>footer{background:var(--ivac-bg,#0c120a) !important;color:var(--ivac-texto,#f2f1ee) !important}
+table th{background:var(--ivac-superficie,#242922) !important;color:var(--ivac-texto,#f2f1ee) !important;border-color:var(--ivac-linha,#2e332c) !important}
+table td{border-color:var(--ivac-linha,#2e332c) !important}
 input,select,textarea{
-  background:#1a2018 !important;color:#f2f1ee !important;border:1px solid #41463f !important}
-input::placeholder,textarea::placeholder{color:#727570 !important}
+  background:var(--ivac-superficie,#1a2018) !important;color:var(--ivac-texto,#f2f1ee) !important;border:1px solid var(--ivac-linha,#41463f) !important}
+input::placeholder,textarea::placeholder{color:var(--ivac-sobre-destaque,#727570) !important}
 input:focus,select:focus,textarea:focus{border-color:#a3e635 !important}
 button:hover,.btn:hover{border-color:#a3e635 !important;color:#a3e635 !important}
 /* imagens e cores fixas muito claras: não deixar "estourar" no escuro */
 img,svg{max-width:100%}
 @media print{
-  :root,html,body{--bg:#fff !important;--fg:#000 !important;background:#fff !important;color:#000 !important}
-  body>header,body>nav,body>aside{background:#fff !important}
+  :root,html,body{--bg:var(--ivac-bg,#ffffff) !important;--fg:var(--ivac-texto,#000000) !important;background:var(--ivac-destaque,#ffffff) !important;color:var(--ivac-sobre-destaque,#000000) !important}
+  body>header,body>nav,body>aside{background:var(--ivac-destaque,#ffffff) !important}
 }
 </style>
 </head>
@@ -50,23 +50,23 @@ img,svg{max-width:100%}
 <style id="pp-barra-voltar">
 #pp-barra{position:fixed;top:0;left:0;right:0;z-index:2147483000;height:60px;
 display:flex;align-items:center;gap:14px;padding:0 16px;
-background:#080808;border-bottom:1px solid #2a2a2a;
+background:var(--ivac-bg,#080808);border-bottom:1px solid var(--ivac-linha,#2a2a2a);
 font-family:"Helvetica Neue",Helvetica,Arial,system-ui,sans-serif;
 -webkit-font-smoothing:antialiased;box-shadow:0 2px 18px rgba(0,0,0,.55)}
-#pp-barra .pp-logo{display:flex;align-items:center;gap:8px;color:#f4f4f2;text-decoration:none;
+#pp-barra .pp-logo{display:flex;align-items:center;gap:8px;color:var(--ivac-texto,#f4f4f2);text-decoration:none;
 font-size:13px;font-weight:800;letter-spacing:-.01em;white-space:nowrap}
-#pp-barra .pp-logo i{width:20px;height:20px;border:1.5px solid #f4f4f2;border-radius:50%;
+#pp-barra .pp-logo i{width:20px;height:20px;border:1.5px solid var(--ivac-linha,#f4f4f2);border-radius:50%;
 display:grid;place-items:center;font-style:normal;font-size:8px;font-weight:700}
 #pp-barra .pp-nome{margin-left:auto;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:10px;
-letter-spacing:.18em;text-transform:uppercase;color:#8a8a86;white-space:nowrap;
+letter-spacing:.18em;text-transform:uppercase;color:var(--ivac-texto-suave,#8a8a86);white-space:nowrap;
 overflow:hidden;text-overflow:ellipsis;max-width:34vw}
 #pp-voltar{display:inline-flex;align-items:center;gap:9px;
-background:#f4f4f2;color:#080808;border:0;cursor:pointer;
+background:var(--ivac-destaque,#f4f4f2);color:var(--ivac-sobre-destaque,#080808);border:0;cursor:pointer;
 font-family:inherit;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;
 padding:0 26px;height:42px;white-space:nowrap;
 transition:background .15s,color .15s,transform .12s}
-#pp-barra .pp-sep{width:1px;height:22px;background:#2f2f2f;flex:0 0 auto}
-#pp-voltar:hover{background:#080808;color:#f4f4f2;outline:1px solid #f4f4f2;
+#pp-barra .pp-sep{width:1px;height:22px;background:var(--ivac-superficie,#2f2f2f);flex:0 0 auto}
+#pp-voltar:hover{background:var(--ivac-bg,#080808);color:var(--ivac-texto,#f4f4f2);outline:1px solid var(--ivac-texto,#f4f4f2);
 outline-offset:-1px;transform:translateX(-2px)}
 #pp-voltar span{font-size:15px;line-height:1;letter-spacing:0}
 body{padding-top:60px!important}
@@ -179,4 +179,5 @@ document.addEventListener("keydown",function(e){
 <div id="toast" class="toast" role="status" aria-live="polite"></div>
 <noscript><div class="noscript">Ative JavaScript para utilizar busca, filtros e leitura por blocos. O acervo original pode ser consultado no repositório GitHub do projeto.</div></noscript>
 <script src="./core.js"></script><script src="./masters.pack.js"></script><script src="./app.js?v=video-20261020"></script>
+<script defer src="ivac-aparencia.js" data-ivac-aparencia="4.5"></script>
 </body></html>
